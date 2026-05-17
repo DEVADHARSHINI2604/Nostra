@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra</title>
+</head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+    href="https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+
+<body>
+    <div class="topic">
+        <a href="Nostra.html" class="rtn" style="text-decoration: none; display: flex; align-items: center; gap: 10px;">
+            <i class="fa-solid fa-leaf"></i> Nostra
+        </a>
+        <div class="head">
+            <ul class="nav-link">
+                <li><a href="Nostra.html" class="nav-bar">Home</a></li>
+                <li><a href="shop.html" class="nav-bar">Shop</a></li>
+                <li><a href="collection.html" class="nav-bar">Collection</a></li>
+                <li><a href="about.html" class="nav-bar">About Us</a></li>
+            </ul>
+        </div>
+        <div class="toggle" onclick="showbar()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+    </div>
+    <div class="side-bar">
+        <p class="mark" onclick="stopbar()">
+            <i class="fa-solid fa-xmark"></i>
+        </p>
+        <div class="side-head">
+            <ul class="side-nav-link">
+                <p class="side-nav-bar"><a href="#"> Home</a></p>
+                <p class="side-nav-bar"><a href="#"> Collection</a></p>
+                <p class="side-nav-bar"><a href="#"> Contact</a></p>
+            </ul>
+        </div>
+    </div>
+    <div class="header">
+        <div class="start">
+            <h1>Level up your style</h1>
+            <p>with our stunning collection</p>
+            <button class="nav-button" onclick="window.location.href='shop.html'">Shop Now</button>
+        </div>
+        <div>
+            <img src="pose 3.jpg" class="image">
+        </div>
+    </div>
+
+    </div>
+    <div class="service">
+        <div class="service-container">
+            <h2>We Provide Best</h2>
+            <h2>Customer Experience</h2>
+        </div>
+        <div class="container">
+            <p>||We ensure that our customer have the best shopping experience</p>
+        </div>
+
+    </div>
+    <div class="nav-service">
+        <div class="service-one">
+            <div class="service-container-one">
+                <h4><b>Satisfiction Guarantee</b></h4>
+                <p>Satisfaction Guarantee ensures that customers feel confident and secure when purchasing a product or
+                    service</p>
+            </div>
+        </div>
+
+        <div class="service-two">
+            <div class="service-container-two">
+                <h4><b>New Arrival Everyday</b></h4>
+                <p>New Arrival Everyday brings you something fresh and exciting every single day. From the latest trends
+                    to unique must-haves.</p>
+            </div>
+        </div>
+
+        <div class="service-three">
+            <div class="service-container-three">
+                <h4><b>Fast & Free Shipping</b></h4>
+                <p>Fast & Free Shipping means you get your orders delivered quickly without any extra cost. </p>
+            </div>
+        </div>
+    </div>
+    <section>
+        <div class="nav-header 1">
+            <h2>New arrival</h2>
+        </div>
+        <div class="nav-section">
+            <div class="nav-images">
+                <img src="image 1.jpg" class="detail" onerror="this.src='https://via.placeholder.com/200x250?text=Product+1'">
+                <button class="click" onclick="window.location.href='shop.html?product=1'">Shop Now</button>
+            </div>
+            <div class="nav-images">
+                <img src="image 2.jpg" class="detail" onerror="this.src='https://via.placeholder.com/200x250?text=Product+2'">
+                <button class="click" onclick="window.location.href='shop.html?product=2'">Shop Now</button>
+            </div>
+            <div class="nav-images">
+                <img src="image 3.jpg" class="detail" onerror="this.src='https://via.placeholder.com/200x250?text=Product+3'">
+                <button class="click" onclick="window.location.href='shop.html?product=3'">Shop Now</button>
+            </div>
+            <div class="nav-images">
+                <img src="image 4.jpg" class="detail" onerror="this.src='https://via.placeholder.com/200x250?text=Product+4'">
+                <button class="click" onclick="window.location.href='shop.html?product=4'">Shop Now</button>
+            </div>
+        </div>
+    </section>
+    <center>
+        <h2>Join our News Letter</h2>
+        <p>Signnup to our email to get exclusive discounts,updates and more</p>
+        <input type="text" placeholder="Enter your Mobile Number" class="boxer">
+        <input type="text" placeholder="Enter your e-mail" class="boxer">
+    </center>
+    <center>
+        <button class="nav-click" onclick="message()">Subscribe</button>
+    </center>
+    <div class="divide">
+        <div class="footer">
+            <h2>Nostra</h2>
+            <p>This is a website in which you can buy see the design of the clothe for more collection you can subcribe
+                with you e-mail</p>
+
+        </div>
+    </div>
+    <style>
+        :root {
+            --primary: #111827;
+            --primary-light: #374151;
+            --accent: #10B981;
+            --bg-light: #F9FAFB;
+            --text-dark: #1F2937;
+            --text-muted: #6B7280;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.1);
+            --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1);
+            --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1);
+            --radius-md: 8px;
+            --radius-lg: 16px;
+        }
+
+        body {
+            font-family: "Inter", sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        .topic {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 5%;
+            background-color: white;
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .rtn {
+            margin: 0;
+            font-size: 1.8rem;
+            color: var(--primary);
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-link {
+            display: flex;
+            column-gap: 40px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-bar {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-link a:hover {
+            color: var(--primary);
+        }
+
+        .toggle {
+            display: none;
+            font-size: 1.5rem;
+            color: var(--primary);
+            cursor: pointer;
+        }
+
+        .side-bar {
+            background-color: var(--primary);
+            width: 250px;
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            left: -100%;
+            padding: 30px;
+            color: white;
+            transition: left 0.4s ease;
+            z-index: 200;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .mark {
+            text-align: right;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .side-head {
+            margin-top: 40px;
+        }
+
+        .side-nav-link {
+            list-style: none;
+            padding: 0;
+        }
+
+        .side-nav-bar {
+            margin-bottom: 20px;
+        }
+
+        .side-nav-bar a {
+            text-decoration: none;
+            color: white;
+            font-size: 1.2rem;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .side-nav-bar a:hover {
+            color: var(--accent);
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 80px 5%;
+            background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+            min-height: 400px;
+        }
+
+        .start {
+            max-width: 500px;
+        }
+
+        .start h1 {
+            font-size: 3.5rem;
+            line-height: 1.2;
+            margin-bottom: 10px;
+            color: var(--primary);
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+
+        .start p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            margin-bottom: 30px;
+        }
+
+        .nav-button {
+            padding: 15px 35px;
+            background: linear-gradient(135deg, var(--accent) 0%, #059669 100%);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+        }
+
+        .nav-button:hover {
+            background: linear-gradient(135deg, #059669 0%, #047857 100%);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(16, 185, 129, 0.6);
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .image {
+            max-width: 450px;
+            width: 400px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            transition: transform 0.5s ease;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .image:hover {
+            transform: scale(1.02);
+        }
+
+        .service {
+            text-align: center;
+            padding: 60px 5% 20px;
+        }
+
+        .service h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin: 5px 0;
+            font-weight: 700;
+        }
+
+        .container p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+
+        .nav-service {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 0 5% 80px;
+        }
+
+        .service-one, .service-two, .service-three {
+            background-color: var(--bg-light);
+            padding: 30px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .service-one:hover, .service-two:hover, .service-three:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .service-one h4, .service-two h4, .service-three h4 {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .service-one p, .service-two p, .service-three p {
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        section {
+            padding: 0 5% 80px;
+        }
+
+        .nav-header h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 40px;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .nav-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .nav-images {
+            background: white;
+            padding: 20px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .nav-images:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .detail {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: var(--radius-md);
+            margin-bottom: 20px;
+        }
+
+        .click {
+            padding: 12px 25px;
+            background-color: white;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+        }
+
+        .click:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        center {
+            padding: 60px 5%;
+            background-color: var(--bg-light);
+            margin-top: 40px;
+        }
+
+        center h2 {
+            font-size: 2.2rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        center p {
+            color: var(--text-muted);
+            margin-bottom: 30px;
+        }
+
+        .boxer {
+            width: 100%;
+            max-width: 400px;
+            padding: 15px 20px;
+            border: 1px solid #D1D5DB;
+            border-radius: 30px;
+            font-size: 1rem;
+            margin-bottom: 15px;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        .boxer:focus {
+            border-color: var(--primary);
+        }
+
+        .nav-click {
+            padding: 15px 40px;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.2s;
+            margin-top: 10px;
+        }
+
+        .nav-click:hover {
+            background-color: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        .divide {
+            background-color: var(--primary);
+            color: white;
+            padding: 60px 5% 40px;
+            text-align: center;
+        }
+
+        .footer h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .footer p {
+            color: #9CA3AF;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        @media screen and (max-width: 768px) {
+            .toggle {
+                display: block;
+            }
+
+            .nav-link {
+                display: none;
+            }
+
+            .header {
+                flex-direction: column;
+                text-align: center;
+                padding: 40px 5%;
+            }
+
+            .image {
+                width: 100%;
+                max-width: 350px;
+                height: auto;
+                margin-top: 40px;
+            }
+
+            .start h1 {
+                font-size: 2.8rem;
+            }
+
+            .nav-service {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-section {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .nav-section {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <script>
+        var sidebar = document.querySelector(".side-bar")
+        function showbar() {
+
+            sidebar.style.left = "0"
+        }
+
+        function stopbar() {
+            sidebar.style.left = "-60%"
+        }
+
+        var divide = document.querySelector(".divide")
+        function message() {
+            alert("Subscription Successfull")
+        }
+
+    </script>
+</body>
+
+
+</html>
